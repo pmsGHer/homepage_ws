@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Corroded Marsh</title>
+  <desc id="desc">Dark fantasy region placeholder artwork.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d120f" />
+      <stop offset="100%" stop-color="#1d2420" />
+    </linearGradient>
+    <radialGradient id="fog" cx="45%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#9cb2a4" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <rect width="1600" height="900" fill="url(#fog)" />
+  <path d="M0 650 Q300 590 580 660 T1200 650 T1600 690 L1600 900 L0 900 Z" fill="#1a1d1a" />
+  <path d="M200 660 Q230 420 320 300 Q360 460 390 700 Z" fill="#2d332e" />
+  <path d="M700 650 Q730 430 820 290 Q860 450 880 690 Z" fill="#323a34" />
+  <path d="M1180 650 Q1210 470 1290 330 Q1320 460 1360 710 Z" fill="#2b322d" />
+  <text x="90" y="835" fill="#b9ccbf" font-size="62" font-family="Georgia, serif" letter-spacing="4">CORRODED MARSH</text>
+</svg>

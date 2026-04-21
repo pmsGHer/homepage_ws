@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Eclipse Cathedral</title>
+  <desc id="desc">Dark fantasy region placeholder artwork.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101015" />
+      <stop offset="100%" stop-color="#18131c" />
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <circle cx="800" cy="210" r="120" fill="#c9b98f" opacity="0.24" />
+  <circle cx="800" cy="210" r="74" fill="#09090b" />
+  <path d="M540 760 L660 260 L740 760 Z" fill="#302d34" />
+  <path d="M690 760 L800 180 L910 760 Z" fill="#3b3740" />
+  <path d="M860 760 L950 280 L1060 760 Z" fill="#2d2a32" />
+  <rect x="520" y="730" width="560" height="50" fill="#141218" />
+  <text x="90" y="835" fill="#d0c3a0" font-size="62" font-family="Georgia, serif" letter-spacing="4">ECLIPSE CATHEDRAL</text>
+</svg>
